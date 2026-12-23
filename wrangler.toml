@@ -3,5 +3,5 @@ main = "_worker.js"
 compatibility_date = "2026-12-17"
 
 [[kv_namespaces]]
-binding = "KV"
+binding = "my-kv-namespace"
 id = "cccccf6109074a1e89a1105a74589d9c"
